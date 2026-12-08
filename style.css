@@ -1,0 +1,33 @@
+/* Estilos: colores y formas */
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg1:#8e2a6b;--bg2:#f58ab8;--tx:#fff;--gold:#ffe3f1}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--tx);background:linear-gradient(160deg,var(--bg1),var(--bg2));text-align:center;overflow-x:hidden}
+.wrap{max-width:480px;margin:0 auto;padding:24px 16px 60px;position:relative;z-index:2}
+h1{font-size:1.9rem;margin:.4em 0;color:var(--gold)}
+p{line-height:1.5}
+.hide{display:none!important}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+.snow i{position:absolute;top:-10px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(105vh) rotate(360deg)}}
+.cd{display:flex;gap:10px;justify-content:center;margin:24px 0}
+.cd div{background:rgba(255,255,255,.12);border:2px solid var(--gold);border-radius:14px;padding:12px 8px;min-width:68px}
+.cd b{display:block;font-size:1.8rem}.cd span{font-size:.75rem}
+.btn{background:var(--gold);color:#7a1f57;border:0;border-radius:30px;padding:14px 30px;font-size:1.1rem;font-weight:bold;font-family:inherit;cursor:pointer;margin:14px 6px}
+.btn:active{transform:scale(.96)}
+.card{background:rgba(255,255,255,.12);border-radius:18px;padding:20px;margin:16px 0}
+.tree{font-size:3rem;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.12)}}
+.cake{display:flex;flex-direction:column-reverse;align-items:center;margin:20px 0}
+.layer{border:0;color:#222;font-family:inherit;font-weight:bold;font-size:.95rem;height:62px;border-radius:12px;margin-top:-2px;cursor:pointer;box-shadow:inset 0 -6px 0 rgba(0,0,0,.15),0 3px 6px rgba(0,0,0,.3);position:relative;line-height:1.2;padding:4px}
+.layer small{display:block;font-weight:normal;font-size:.7rem}
+.layer.locked{filter:grayscale(.85) brightness(.6);cursor:not-allowed}
+.layer.open{box-shadow:inset 0 -6px 0 rgba(0,0,0,.15),0 0 16px 4px var(--gold)}
+.candles{font-size:2rem;height:44px;letter-spacing:6px}
+.flame{display:inline-block;animation:fl .4s infinite alternate}
+@keyframes fl{to{transform:scale(1.2) rotate(6deg)}}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:10;display:flex;align-items:center;justify-content:center;padding:20px}
+.vale{background:#fffaf0;color:#3a2410;border:4px dashed var(--c);border-radius:18px;padding:22px;max-width:360px;animation:pop .4s}
+@keyframes pop{from{transform:scale(.4);opacity:0}}
+.vale h2{margin:.2em 0;color:var(--c);filter:brightness(.7)}
+.mini{font-size:.75rem;opacity:.7;margin-top:30px;background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer}
